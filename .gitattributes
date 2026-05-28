@@ -1,2 +1,54 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>私の最初のホームページ</title>
+
+    <style>
+        body {
+            background-color: #e0f7fa;
+            color: #333333;
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+
+        h1 {
+            color: #00796b;
+        }
+
+        .profile {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            width: 400px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        ul {
+            line-height: 1.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>ようこそ!</h1>
+
+    <div class="profile">
+        <h2>私の最初のホームページ</h2>
+
+        <p><strong>名前:</strong> 山田 太郎</p>
+
+        <p><strong>学部学科:</strong> 情報工学部 情報システム学科</p>
+
+        <p><strong>趣味:</strong></p>
+        <ul>
+            <li>ゲーム</li>
+            <li>音楽鑑賞</li>
+            <li>プログラミング</li>
+        </ul>
+    </div>
+
+</body>
+</html>
